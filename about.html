@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>About — ASHFALL</title>
+  <meta name="description" content="Who runs ASHFALL, how we think about Rust and the values behind our community.">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#101112">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="ASHFALL">
+  <meta property="og:title" content="About — ASHFALL">
+  <meta property="og:description" content="Who runs ASHFALL, how we think about Rust and the values behind our community.">
+  <meta property="og:image" content="assets/images/og-image.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/inter-400.woff" as="font" type="font/woff" crossorigin>
+  <link rel="preload" href="assets/fonts/inter-display-700.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <script>document.documentElement.className += " js";</script>
+</head>
+<body data-page="about" data-title="About">
+  <div style="position:fixed;left:12px;bottom:12px;z-index:95;background:#C8753D;color:#120d09;font:600 11px/1.3 Inter,system-ui,sans-serif;padding:6px 10px;border-radius:4px;max-width:calc(100vw - 84px)">Template demo · sample data</div>
+  <div data-site-header></div>
+  <noscript>
+    <nav class="noscript-nav" aria-label="Primary"><a href="index.html">Home</a> <a href="servers.html">Servers</a> <a href="rules.html">Rules</a> <a href="store.html">Store</a> <a href="faq.html">FAQ</a> <a href="about.html">About</a></nav>
+  </noscript>
+  <main id="main" tabindex="-1">
+    <section class="page-hero">
+      <div class="page-hero__media" aria-hidden="true"></div>
+      <div class="container page-hero__inner">
+        <ol class="breadcrumb" data-enter style="--i:0" aria-label="Breadcrumb">
+          <li><a href="index.html">Home</a></li>
+          <li aria-current="page">About</li>
+        </ol>
+        <span class="eyebrow" data-enter style="--i:1" data-bind="about.hero.eyebrow">About</span>
+        <h1 class="page-hero__title" data-enter style="--i:2" data-bind="about.hero.title">About us</h1>
+        <p class="lead" data-enter style="--i:3" data-bind="about.hero.lead" data-hide-empty></p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="intro-title">
+      <div class="container">
+        <div class="split split--center">
+          <div data-reveal>
+            <span class="eyebrow"><span class="index-label">01</span>Introduction</span>
+            <h2 class="h2" id="intro-title" style="margin:20px 0 28px" data-bind="about.intro.title">Who we are</h2>
+            <div class="prose" data-paragraphs="about.intro.paragraphs"></div>
+          </div>
+          <figure class="media-frame" data-reveal style="--i:1;margin:0">
+            <img src="assets/images/about.jpg" data-src="about.image" data-alt="about.imageAlt" alt="" width="1600" height="1000" loading="lazy" decoding="async">
+          </figure>
+        </div>
+        <div class="stat-row" data-facts style="margin-top:clamp(3rem,6vw,5rem)"></div>
+      </div>
+    </section>
+
+    <section class="section section--alt" aria-labelledby="philosophy-title">
+      <div class="container split">
+        <div data-reveal>
+          <span class="eyebrow"><span class="index-label">02</span><span data-bind="about.philosophy.eyebrow">Philosophy</span></span>
+          <h2 class="h2" id="philosophy-title" style="margin-top:20px" data-bind="about.philosophy.title"></h2>
+        </div>
+        <div class="prose prose--lg" data-reveal style="--i:1" data-paragraphs="about.philosophy.paragraphs"></div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="features-title">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-head__title" data-reveal>
+            <span class="eyebrow"><span class="index-label">03</span>What you get</span>
+            <h2 class="h2" id="features-title">Built around the player</h2>
+          </div>
+        </div>
+        <div class="feature-grid feature-grid--2" data-features="about.features"></div>
+      </div>
+    </section>
+
+    <section class="section section--alt" aria-labelledby="values-title">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-head__title" data-reveal>
+            <span class="eyebrow"><span class="index-label">04</span>Community values</span>
+            <h2 class="h2" id="values-title">What we stand for</h2>
+          </div>
+        </div>
+        <ol class="values" data-values></ol>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="team-title">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-head__title" data-reveal>
+            <span class="eyebrow"><span class="index-label">05</span>The team</span>
+            <h2 class="h2" id="team-title">The people behind the servers</h2>
+          </div>
+        </div>
+        <div class="team" data-team></div>
+      </div>
+    </section>
+
+    <section class="section" id="community" aria-labelledby="community-title">
+      <div class="container">
+        <div class="cta-panel" data-reveal>
+          <div class="cta-panel__body">
+            <span class="eyebrow" data-bind="home.community.eyebrow">Community</span>
+            <h2 class="h2" id="community-title" data-bind="about.cta.title">Join the community</h2>
+            <p class="lead" data-bind="about.cta.text"></p>
+            <div class="cta-panel__actions">
+              <a class="btn btn--primary" data-href="links.discord" data-hide-empty href="#">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 6.5c2-1.3 4.3-2 7-2s5 .7 7 2c1 2.8 1.6 6.2 1.5 10-1.8 1.6-4 2.6-6.3 3l-1.2-2.2a14 14 0 0 1-2 0l-1.2 2.2c-2.3-.4-4.5-1.4-6.3-3-.1-3.8.5-7.2 1.5-10z"/><circle cx="9.3" cy="12.5" r="1.2"/><circle cx="14.7" cy="12.5" r="1.2"/></svg>
+                <span data-bind="home.community.button">Join our Discord</span>
+              </a>
+              <a class="btn" href="faq.html">Read the FAQ</a>
+            </div>
+            <p class="discord-stat" data-discord-online hidden><span class="status" data-state="online"><span class="status__dot" aria-hidden="true"></span></span><span><b>—</b> members online on Discord</span></p>
+          </div>
+          <ul class="social-list cta-panel__aside" data-socials aria-label="Social links"></ul>
+        </div>
+      </div>
+    </section>
+  </main>
+  <div data-site-footer></div>
+
+  <script defer src="js/config.js"></script>
+  <script defer src="js/icons.js"></script>
+  <script defer src="js/main.js"></script>
+  <script defer src="js/integrations/integrations.js"></script>
+  <script defer src="js/integrations/providers.js"></script>
+  <script defer src="js/sections.js"></script>
+</body>
+</html>

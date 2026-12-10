@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>ASHFALL — Premium Rust Server</title>
+  <meta name="description" content="ASHFALL is a Rust community running balanced vanilla+ servers with active administration and weekly wipes.">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#101112">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="ASHFALL">
+  <meta property="og:title" content="ASHFALL — Premium Rust Server">
+  <meta property="og:description" content="ASHFALL is a Rust community running balanced vanilla+ servers with active administration and weekly wipes.">
+  <meta property="og:image" content="assets/images/og-image.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/inter-400.woff" as="font" type="font/woff" crossorigin>
+  <link rel="preload" href="assets/fonts/inter-display-700.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <script>document.documentElement.className += " js";</script>
+</head>
+<body data-page="home">
+  <div style="position:fixed;left:12px;bottom:12px;z-index:95;background:#C8753D;color:#120d09;font:600 11px/1.3 Inter,system-ui,sans-serif;padding:6px 10px;border-radius:4px;max-width:calc(100vw - 84px)">Template demo · sample data</div>
+  <div data-site-header></div>
+  <noscript>
+    <nav class="noscript-nav" aria-label="Primary"><a href="index.html">Home</a> <a href="servers.html">Servers</a> <a href="rules.html">Rules</a> <a href="store.html">Store</a> <a href="faq.html">FAQ</a> <a href="about.html">About</a></nav>
+  </noscript>
+  <main id="main" tabindex="-1">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero__media" role="img" aria-label="Industrial wasteland at dusk"></div>
+      <div class="hero__overlay" aria-hidden="true"></div>
+      <div class="container">
+        <div class="hero__content">
+          <span class="eyebrow" data-enter style="--i:0" data-bind="home.hero.eyebrow">Vanilla+ Rust</span>
+          <h1 class="hero__title" id="hero-title" data-enter style="--i:1" data-hero-title>Built to survive<span class="accent-dot">.</span></h1>
+          <p class="hero__tagline" data-enter style="--i:2" data-bind="home.hero.tagline">More than a server. A community built around survival.</p>
+          <p class="hero__subtitle" data-enter style="--i:3" data-bind="home.hero.subtitle"></p>
+          <div class="hero__actions" data-enter style="--i:4">
+            <a class="btn btn--primary" href="servers.html" data-primary-connect><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z"/></svg><span data-bind="home.hero.primaryButton">Connect to server</span></a>
+            <a class="btn btn--ghost" href="#community" data-href="links.discord"><span data-bind="home.hero.secondaryButton">Join Discord</span><svg class="btn__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </div>
+        </div>
+      </div>
+      <span class="hero__scroll" aria-hidden="true">Scroll</span>
+    </section>
+
+    <div class="statusbar-wrap">
+      <div class="container" data-statusbar aria-live="polite">
+        <div class="statusbar" aria-hidden="true"><div class="statusbar__cell"><span class="skeleton"></span></div></div>
+      </div>
+    </div>
+
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-head__title" data-reveal>
+            <span class="eyebrow"><span class="index-label">01</span><span data-bind="home.about.eyebrow"></span></span>
+            <h2 class="h2" id="about-title" data-bind="home.about.title"></h2>
+            <p class="lead" data-bind="home.about.lead" data-hide-empty></p>
+          </div>
+          <div class="section-head__aside" data-reveal><a class="link-arrow" href="about.html">About the community<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+        </div>
+        <div class="feature-grid" data-features="home.about.features"></div>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="servers" aria-labelledby="servers-title">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-head__title" data-reveal>
+            <span class="eyebrow"><span class="index-label">02</span><span data-bind="home.servers.eyebrow"></span></span>
+            <h2 class="h2" id="servers-title" data-bind="home.servers.title"></h2>
+            <p class="lead" data-bind="home.servers.lead" data-hide-empty></p>
+          </div>
+          <div class="section-head__aside" data-reveal><a class="btn" href="servers.html">All servers<svg class="btn__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+        </div>
+        <div class="server-list" data-server-list></div>
+      </div>
+    </section>
+
+    <section class="section" id="wipe" aria-labelledby="wipe-title">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-head__title" data-reveal>
+            <span class="eyebrow"><span class="index-label">03</span><span data-bind="home.wipe.eyebrow"></span></span>
+            <h2 class="h2" id="wipe-title" data-bind="home.wipe.title"></h2>
+            <p class="lead" data-bind="home.wipe.lead" data-hide-empty></p>
+          </div>
+          
+        </div>
+        <div class="wipe" data-wipe data-reveal></div>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="store" aria-labelledby="store-title">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-head__title" data-reveal>
+            <span class="eyebrow"><span class="index-label">04</span><span data-bind="home.store.eyebrow"></span></span>
+            <h2 class="h2" id="store-title" data-bind="home.store.title"></h2>
+            <p class="lead" data-bind="home.store.lead" data-hide-empty></p>
+          </div>
+          <div class="section-head__aside" data-reveal><a class="btn" href="store.html">View all packages<svg class="btn__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+        </div>
+        <div data-store-preview></div>
+      </div>
+    </section>
+
+    <section class="section" id="community" aria-labelledby="community-title">
+      <div class="container">
+        <div class="cta-panel" data-reveal>
+          <div class="cta-panel__body">
+            <span class="eyebrow" data-bind="home.community.eyebrow">Community</span>
+            <h2 class="h2" id="community-title" data-bind="home.community.title">Join the community</h2>
+            <p class="lead" data-bind="home.community.text"></p>
+            <div class="cta-panel__actions">
+              <a class="btn btn--primary" data-href="links.discord" data-hide-empty href="#">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 6.5c2-1.3 4.3-2 7-2s5 .7 7 2c1 2.8 1.6 6.2 1.5 10-1.8 1.6-4 2.6-6.3 3l-1.2-2.2a14 14 0 0 1-2 0l-1.2 2.2c-2.3-.4-4.5-1.4-6.3-3-.1-3.8.5-7.2 1.5-10z"/><circle cx="9.3" cy="12.5" r="1.2"/><circle cx="14.7" cy="12.5" r="1.2"/></svg>
+                <span data-bind="home.community.button">Join our Discord</span>
+              </a>
+              <a class="btn" href="faq.html">Read the FAQ</a>
+            </div>
+            <p class="discord-stat" data-discord-online hidden><span class="status" data-state="online"><span class="status__dot" aria-hidden="true"></span></span><span><b>—</b> members online on Discord</span></p>
+          </div>
+          <ul class="social-list cta-panel__aside" data-socials aria-label="Social links"></ul>
+        </div>
+      </div>
+    </section>
+  </main>
+  <div data-site-footer></div>
+
+  <script defer src="js/config.js"></script>
+  <script defer src="js/icons.js"></script>
+  <script defer src="js/main.js"></script>
+  <script defer src="js/integrations/integrations.js"></script>
+  <script defer src="js/integrations/providers.js"></script>
+  <script defer src="js/sections.js"></script>
+  <script defer src="js/servers.js"></script>
+  <script defer src="js/store.js"></script>
+</body>
+</html>
